@@ -1,0 +1,411 @@
+{
+  "corpus": {
+    "raw_hits": 6177,
+    "retrieved_unique": 150,
+    "excluded_off_topic": 11,
+    "retained_harvest": 139,
+    "bba_retained": 22,
+    "targeted_core_added": 21,
+    "total_structured_corpus": 160
+  },
+  "totals": {
+    "total_participants": 12220,
+    "total_datasets": 8,
+    "total_trials": 10,
+    "total_programs": 7
+  },
+  "aria_e_trials": [
+    {
+      "Antibody": "Aducanumab",
+      "Trial": "EMERGE + ENGAGE (integrated, 2 trials)",
+      "n_trials": 2,
+      "Dose": "10 mg/kg IV q4w",
+      "Isotype": "IgG1",
+      "Epitope": "A\u03b23\u20137 (N-term)",
+      "Group": "N-terminal / pGlu3",
+      "a_ev": 362,
+      "a_n": 1029,
+      "p_ev": 29,
+      "p_n": 1087,
+      "Ref": "Salloway et al., 2022 (JAMA Neurol)",
+      "stats": {
+        "a_pct": 35.2,
+        "p_pct": 2.7,
+        "OR": 19.8,
+        "OR_lo": 13.4,
+        "OR_hi": 29.26,
+        "log_or": 2.985693948341918,
+        "var_or": 0.03968961951884975,
+        "RR": 13.19,
+        "RR_lo": 9.12,
+        "RR_hi": 19.06,
+        "RD_pct": 32.5,
+        "NNH": 3.1
+      }
+    },
+    {
+      "Antibody": "Donanemab",
+      "Trial": "TRAILBLAZER-ALZ 2 (1 trial)",
+      "n_trials": 1,
+      "Dose": "1400 mg IV q4w",
+      "Isotype": "IgG1",
+      "Epitope": "pGlu3\u20137 (N-trunc)",
+      "Group": "N-terminal / pGlu3",
+      "a_ev": 205,
+      "a_n": 853,
+      "p_ev": 17,
+      "p_n": 874,
+      "Ref": "Sims et al., 2023 (JAMA)",
+      "stats": {
+        "a_pct": 24.0,
+        "p_pct": 1.9,
+        "OR": 15.95,
+        "OR_lo": 9.62,
+        "OR_hi": 26.43,
+        "log_or": 2.7693438573276974,
+        "var_or": 0.06641164921231964,
+        "RR": 12.36,
+        "RR_lo": 7.6,
+        "RR_hi": 20.08,
+        "RD_pct": 22.1,
+        "NNH": 4.5
+      }
+    },
+    {
+      "Antibody": "Gantenerumab",
+      "Trial": "GRADUATE I + II (integrated, 2 trials)",
+      "n_trials": 2,
+      "Dose": "510 mg SC q2w",
+      "Isotype": "IgG1",
+      "Epitope": "A\u03b23\u201311 + 18\u201327 (bipartite)",
+      "Group": "N-terminal / pGlu3",
+      "a_ev": 248,
+      "a_n": 993,
+      "p_ev": 26,
+      "p_n": 985,
+      "Ref": "Bateman et al., 2023 (NEJM)",
+      "stats": {
+        "a_pct": 25.0,
+        "p_pct": 2.6,
+        "OR": 12.28,
+        "OR_lo": 8.11,
+        "OR_hi": 18.6,
+        "log_or": 2.5078390646473787,
+        "var_or": 0.044878831272819615,
+        "RR": 9.46,
+        "RR_lo": 6.38,
+        "RR_hi": 14.03,
+        "RD_pct": 22.3,
+        "NNH": 4.5
+      }
+    },
+    {
+      "Antibody": "Bapineuzumab (APOE4+)",
+      "Trial": "Study 302 (1 trial)",
+      "n_trials": 1,
+      "Dose": "0.5 mg/kg IV q13w*",
+      "Isotype": "IgG1",
+      "Epitope": "A\u03b21\u20135 (N-term)",
+      "Group": "N-terminal / pGlu3",
+      "a_ev": 109,
+      "a_n": 650,
+      "p_ev": 9,
+      "p_n": 431,
+      "Ref": "Salloway et al., 2014 (NEJM)",
+      "stats": {
+        "a_pct": 16.8,
+        "p_pct": 2.1,
+        "OR": 9.45,
+        "OR_lo": 4.73,
+        "OR_hi": 18.86,
+        "log_or": 2.245709340082455,
+        "var_or": 0.12450352011965193,
+        "RR": 8.03,
+        "RR_lo": 4.11,
+        "RR_hi": 15.67,
+        "RD_pct": 14.7,
+        "NNH": 6.8
+      }
+    },
+    {
+      "Antibody": "Bapineuzumab (APOE4\u2212)",
+      "Trial": "Study 301 (1 trial)",
+      "n_trials": 1,
+      "Dose": "1.0 mg/kg IV q13w*",
+      "Isotype": "IgG1",
+      "Epitope": "A\u03b21\u20135 (N-term)",
+      "Group": "N-terminal / pGlu3",
+      "a_ev": 24,
+      "a_n": 253,
+      "p_ev": 1,
+      "p_n": 328,
+      "Ref": "Salloway et al., 2014 (NEJM)",
+      "stats": {
+        "a_pct": 9.5,
+        "p_pct": 0.3,
+        "OR": 34.27,
+        "OR_lo": 4.6,
+        "OR_hi": 255.14,
+        "log_or": 3.5342919976909593,
+        "var_or": 1.049091582869276,
+        "RR": 31.11,
+        "RR_lo": 4.24,
+        "RR_hi": 228.46,
+        "RD_pct": 9.2,
+        "NNH": 10.9
+      }
+    },
+    {
+      "Antibody": "Lecanemab",
+      "Trial": "Clarity AD (1 trial)",
+      "n_trials": 1,
+      "Dose": "10 mg/kg IV q2w",
+      "Isotype": "IgG1",
+      "Epitope": "A\u03b21\u201316 (protofibril)",
+      "Group": "N-terminal / pGlu3",
+      "a_ev": 113,
+      "a_n": 898,
+      "p_ev": 15,
+      "p_n": 897,
+      "Ref": "van Dyck et al., 2023 (NEJM)",
+      "stats": {
+        "a_pct": 12.6,
+        "p_pct": 1.7,
+        "OR": 8.46,
+        "OR_lo": 4.9,
+        "OR_hi": 14.63,
+        "log_or": 2.1358459558345135,
+        "var_or": 0.07792389638718161,
+        "RR": 7.52,
+        "RR_lo": 4.43,
+        "RR_hi": 12.79,
+        "RD_pct": 10.9,
+        "NNH": 9.2
+      }
+    },
+    {
+      "Antibody": "Solanezumab",
+      "Trial": "EXPEDITION 3 (1 trial)",
+      "n_trials": 1,
+      "Dose": "400 mg IV q4w",
+      "Isotype": "IgG1",
+      "Epitope": "A\u03b216\u201326 (Mid-domain)",
+      "Group": "Mid-domain",
+      "a_ev": 1,
+      "a_n": 1057,
+      "p_ev": 2,
+      "p_n": 1072,
+      "Ref": "Honig et al., 2018 (NEJM)",
+      "stats": {
+        "a_pct": 0.1,
+        "p_pct": 0.2,
+        "OR": 0.51,
+        "OR_lo": 0.05,
+        "OR_hi": 5.6,
+        "log_or": -0.6799767173702003,
+        "var_or": 1.5018815491362218,
+        "RR": 0.51,
+        "RR_lo": 0.05,
+        "RR_hi": 5.58,
+        "RD_pct": -0.1,
+        "NNH": null
+      }
+    },
+    {
+      "Antibody": "Crenezumab",
+      "Trial": "CREAD 1 (1 trial)",
+      "n_trials": 1,
+      "Dose": "60 mg/kg IV q4w",
+      "Isotype": "IgG4",
+      "Epitope": "A\u03b213\u201324 (Mid-domain)",
+      "Group": "Mid-domain",
+      "a_ev": 2,
+      "a_n": 404,
+      "p_ev": 2,
+      "p_n": 409,
+      "Ref": "Ostrowitzki et al., 2022 (JAMA Neurol)",
+      "stats": {
+        "a_pct": 0.5,
+        "p_pct": 0.5,
+        "OR": 1.01,
+        "OR_lo": 0.14,
+        "OR_hi": 7.22,
+        "log_or": 0.012361096823573926,
+        "var_or": 1.0049445646460573,
+        "RR": 1.01,
+        "RR_lo": 0.14,
+        "RR_hi": 7.15,
+        "RD_pct": 0.0,
+        "NNH": null
+      }
+    }
+  ],
+  "mh_aria_e_nterm": {
+    "k": 6,
+    "OR": 13.99,
+    "CI_lo": 11.31,
+    "CI_hi": 17.32,
+    "I2": 43.9
+  },
+  "mh_aria_e_nterm_ge5": {
+    "k": 5,
+    "OR": 13.77,
+    "CI_lo": 11.12,
+    "CI_hi": 17.07,
+    "I2": 50.7
+  },
+  "mh_aria_e_mid": {
+    "k": 2,
+    "OR": 0.76,
+    "CI_lo": 0.17,
+    "CI_hi": 3.4,
+    "I2": 0.0
+  },
+  "loo_nterm": [
+    {
+      "omitted": "Aducanumab",
+      "k": 5,
+      "OR": 12.07,
+      "CI_lo": 9.36,
+      "CI_hi": 15.57,
+      "I2": 6.9
+    },
+    {
+      "omitted": "Donanemab",
+      "k": 5,
+      "OR": 13.58,
+      "CI_lo": 10.74,
+      "CI_hi": 17.18,
+      "I2": 53.2
+    },
+    {
+      "omitted": "Gantenerumab",
+      "k": 5,
+      "OR": 14.62,
+      "CI_lo": 11.4,
+      "CI_hi": 18.74,
+      "I2": 52.8
+    },
+    {
+      "omitted": "Bapineuzumab (APOE4+)",
+      "k": 5,
+      "OR": 14.63,
+      "CI_lo": 11.7,
+      "CI_hi": 18.29,
+      "I2": 47.5
+    },
+    {
+      "omitted": "Bapineuzumab (APOE4\u2212)",
+      "k": 5,
+      "OR": 13.77,
+      "CI_lo": 11.12,
+      "CI_hi": 17.07,
+      "I2": 50.7
+    },
+    {
+      "omitted": "Lecanemab",
+      "k": 5,
+      "OR": 15.19,
+      "CI_lo": 12.05,
+      "CI_hi": 19.16,
+      "I2": 23.9
+    }
+  ],
+  "aria_h_trials": [
+    {
+      "Antibody": "Aducanumab",
+      "Trial": "EMERGE + ENGAGE (10 mg/kg, microhemorrhage)",
+      "a_ev": 197,
+      "a_n": 1029,
+      "p_ev": 72,
+      "p_n": 1087,
+      "stats": {
+        "a_pct": 19.1,
+        "p_pct": 6.6,
+        "OR": 3.34,
+        "OR_lo": 2.51,
+        "OR_hi": 4.44,
+        "log_or": 1.2053490603766124,
+        "var_or": 0.021152175772668508,
+        "RR": 2.89,
+        "RR_lo": 2.24,
+        "RR_hi": 3.73,
+        "RD_pct": 12.5,
+        "NNH": 8.0
+      }
+    },
+    {
+      "Antibody": "Donanemab",
+      "Trial": "TRAILBLAZER-ALZ 2 (any ARIA-H)",
+      "a_ev": 268,
+      "a_n": 853,
+      "p_ev": 119,
+      "p_n": 874,
+      "stats": {
+        "a_pct": 31.4,
+        "p_pct": 13.6,
+        "OR": 2.91,
+        "OR_lo": 2.28,
+        "OR_hi": 3.7,
+        "log_or": 1.0669693894164956,
+        "var_or": 0.01516860964877989,
+        "RR": 2.31,
+        "RR_lo": 1.9,
+        "RR_hi": 2.8,
+        "RD_pct": 17.8,
+        "NNH": 5.6
+      }
+    },
+    {
+      "Antibody": "Gantenerumab",
+      "Trial": "GRADUATE I + II (any ARIA-H)",
+      "a_ev": 227,
+      "a_n": 993,
+      "p_ev": 121,
+      "p_n": 985,
+      "stats": {
+        "a_pct": 22.9,
+        "p_pct": 12.3,
+        "OR": 2.12,
+        "OR_lo": 1.66,
+        "OR_hi": 2.69,
+        "log_or": 0.7495500709481259,
+        "var_or": 0.015132639589657725,
+        "RR": 1.86,
+        "RR_lo": 1.52,
+        "RR_hi": 2.28,
+        "RD_pct": 10.6,
+        "NNH": 9.5
+      }
+    },
+    {
+      "Antibody": "Lecanemab",
+      "Trial": "Clarity AD (any ARIA-H)",
+      "a_ev": 152,
+      "a_n": 898,
+      "p_ev": 80,
+      "p_n": 897,
+      "stats": {
+        "a_pct": 16.9,
+        "p_pct": 8.9,
+        "OR": 2.08,
+        "OR_lo": 1.56,
+        "OR_hi": 2.78,
+        "log_or": 0.7327673808286369,
+        "var_or": 0.021643420150225932,
+        "RR": 1.9,
+        "RR_lo": 1.47,
+        "RR_hi": 2.45,
+        "RD_pct": 8.0,
+        "NNH": 12.5
+      }
+    }
+  ],
+  "mh_aria_h_nterm": {
+    "k": 4,
+    "OR": 2.56,
+    "CI_lo": 2.24,
+    "CI_hi": 2.91,
+    "I2": 65.8
+  }
+}
